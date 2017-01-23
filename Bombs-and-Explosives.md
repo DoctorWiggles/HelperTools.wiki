@@ -64,4 +64,7 @@
 
 ![image](http://imgur.com/eSjFNHN.png)
 
+### Void Bomb:
+ * Creative only bomb
+  * Destroys all blocks with the area
 
