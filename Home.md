@@ -18,6 +18,7 @@
 
 ### Mirage Husk Demonstration
 
-[![videolinks](http://imgur.com/GxyUR7i)](https://www.youtube.com/watch?v=m5Kdd1F1-rY)
+[![videolinks](http://imgur.com/GxyUR7i.png)](https://www.youtube.com/watch?v=m5Kdd1F1-rY)
+
 
 
