@@ -14,7 +14,7 @@
 
 ### Euclidean Transposer Demonstration
 
-[![videolinks](https://cloud.githubusercontent.com/assets/10700823/22185819/748357aa-e0a1-11e6-9153-e132a1474743.jpg)](https://youtu.be/xZ_swyp83hA)
+[![videolinks](http://i.imgur.com/G4cRQAj.jpg)](https://youtu.be/xZ_swyp83hA)
 
 ### Mirage Husk Demonstration
 
