@@ -20,5 +20,11 @@
 
 [![videolinks](http://imgur.com/GxyUR7i.png)](https://www.youtube.com/watch?v=m5Kdd1F1-rY)
 
+### Bomb Demonstrations
 
+[![videolinks](http://imgur.com/M4MXVeZ.png)](https://www.youtube.com/watch?v=8b0DFqc24fg&feature=youtu.be)
+
+### Creative Suppport
+
+[![videolinks](http://imgur.com/kUKr65Q.png)](https://www.youtube.com/watch?v=QxVkLKBkxug&feature=youtu.be)
 
