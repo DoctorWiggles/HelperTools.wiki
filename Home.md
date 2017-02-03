@@ -1,4 +1,4 @@
-# Welcome to the HelperTools 1.10.2 wiki!
+# Welcome to the HelperTools 1.10.2+ wiki!
 
 ![image](http://puu.sh/g8Clh/c0b0e7f357.png)
 
