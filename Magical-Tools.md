@@ -17,7 +17,7 @@
  * Tool used to swap blocks quickly
   * While sneaking right click to select a block
   * Right click to swap from your inventory into the world
-  * Sneaking while swinging changes the placement mode
+  * Sneaking while swinging (use attack/destroy as if you were going to break a block while holding shift) changes the placement mode
   * Single mode: Swap a single block in the world
   * Flush mode: Swaps matching blocks in a flat plane
   * Mass mode: Swaps blocks in a cuboid shape
@@ -72,6 +72,5 @@
   * Or craft from raw bow ingredients
 
 ![image](http://imgur.com/KD3ZS3X.png)
-
 
 
